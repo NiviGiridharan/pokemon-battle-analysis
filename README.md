@@ -6,7 +6,7 @@ A comprehensive statistical analysis using multiple regression techniques to pre
 
 This project applies advanced regression modeling to understand what factors determine a Pokémon's success in battle. Using a dataset of Pokémon combat statistics and battle outcomes, we built and compared multiple predictive models to identify the key attributes that influence winning percentage.
 
-**Context:** Master's degree coursework project for the subject of Applied Regression at Florida State University
+**Context:** Master's degree coursework project for Applied Regression Analysis
 
 ### Why Pokémon?
 
@@ -164,9 +164,38 @@ This was a collaborative group project completed with:
 
 The Pokémon dataset used in this analysis was obtained from Kaggle. The dataset includes comprehensive combat statistics and battle outcome data for Pokémon across multiple generations.
 
+## ⚠️ Academic Integrity Notice
+
+**This repository contains completed coursework from a graduate-level Applied Regression Analysis course.**
+
+**For Current Students:**
+- This project is shared publicly for **educational reference and portfolio purposes only**
+- **DO NOT** submit this work or any derivative of it as your own
+- Use this as a learning resource to understand methodology and approach
+- Academic dishonesty violations can result in serious consequences including expulsion
+- Your professor can easily detect plagiarism through code similarity tools
+
+**For Educators:**
+If you are teaching a similar course and would like me to temporarily make this repository private during your term, please reach out.
+
+**For Employers/Recruiters:**
+This project demonstrates my ability to conduct rigorous statistical analysis, document my work professionally, and maintain academic integrity standards.
+
 ## 📝 License
 
-This project was completed as academic coursework. Feel free to use for educational purposes with attribution.
+This project is shared under the following terms:
+
+**For Educational Reference:** You may view this code to learn regression analysis techniques and R programming approaches.
+
+**Attribution Required:** If you reference this work in any capacity, you must provide clear attribution to this repository and its authors.
+
+**Academic Use Prohibited:** This work may not be submitted, in whole or in part, as coursework for any academic program.
+
+**Commercial Use:** Please contact for permission.
+
+---
+
+**Copyright © 2024** - This project represents original academic work completed for graduate coursework.
 
 ---
 
